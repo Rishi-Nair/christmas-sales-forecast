@@ -1,0 +1,90 @@
+{
+  "data": {
+    "orders": 39516,
+    "weeks": 105,
+    "christmas_products": 257
+  },
+  "season": {
+    "peak_week_2010": "12 Dec 2010",
+    "run_up_vs_summer_2010": 1.9,
+    "christmas_share_sep_nov_pct": 73.4,
+    "christmas_half_sold": {
+      "2010": "24 Oct 2010",
+      "2011": "23 Oct 2011"
+    }
+  },
+  "forecast": {
+    "train_end": "2011-08-28",
+    "test_weeks": 14,
+    "growth_factor": 1.008,
+    "best_method": "Smoothed last year x growth",
+    "scores": {
+      "Recent average": {
+        "weekly_error_pct": 35.8,
+        "season_total_error_pct": -38.0
+      },
+      "Same week last year": {
+        "weekly_error_pct": 20.9,
+        "season_total_error_pct": 0.6
+      },
+      "Last year x growth": {
+        "weekly_error_pct": 20.7,
+        "season_total_error_pct": 1.4
+      },
+      "Smoothed last year x growth": {
+        "weekly_error_pct": 16.1,
+        "season_total_error_pct": 1.7
+      }
+    }
+  },
+  "surge_top5": [
+    {
+      "product": "Hand Warmer Owl Design",
+      "surge": 215.6,
+      "peak_month": 11
+    },
+    {
+      "product": "Christmas Lights 10 Vintage Baubles",
+      "surge": 64.6,
+      "peak_month": 12
+    },
+    {
+      "product": "3 Hearts Hanging Decoration Rustic",
+      "surge": 61.7,
+      "peak_month": 11
+    },
+    {
+      "product": "Rotating Silver Angels T-Light Hldr",
+      "surge": 44.3,
+      "peak_month": 12
+    },
+    {
+      "product": "Red Woolly Hottie White Heart",
+      "surge": 40.9,
+      "peak_month": 12
+    }
+  ],
+  "hidden_seasonal_count": 30,
+  "hidden_top5": [
+    {
+      "product": "Hand Warmer Owl Design",
+      "surge": 215.6
+    },
+    {
+      "product": "3 Hearts Hanging Decoration Rustic",
+      "surge": 61.7
+    },
+    {
+      "product": "Rotating Silver Angels T-Light Hldr",
+      "surge": 44.3
+    },
+    {
+      "product": "Red Woolly Hottie White Heart",
+      "surge": 40.9
+    },
+    {
+      "product": "White Skull Hot Water Bottle",
+      "surge": 29.3
+    }
+  ]
+}
